@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18184587953"></script>
+<!-- Google tag (gtag.js), loaded after first interaction or shortly after page load so it doesn't slow the page -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'AW-18184587953');
+  (function () {
+    var loaded = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function load() {
+      if (loaded) return; loaded = true;
+      evs.forEach(function (e) { removeEventListener(e, load); });
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18184587953';
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { addEventListener(e, load, { passive: true, once: true }); });
+    addEventListener('load', function () { setTimeout(load, 3500); });
+  })();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -153,12 +163,12 @@
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/images/gates/gate-hero-sm.webp" media="(max-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="/images/gates/gate-hero.webp" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 
 </head>
 <body>
@@ -177,7 +187,7 @@
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="/images/logo.png" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
+      <img src="/images/logo.webp" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
     </a>
     <ul class="nav-menu" id="navMenu">
       <li><a href="/" id="nav-home">Home</a></li>
@@ -253,7 +263,7 @@
           </div>
         </div>
         <div class="feature-card-img">
-          <img src="/images/gates/poco-tech-gate-board.jpg" alt="POCO Garage Doors technician programming a LiftMaster universal receiver on a residential gate operator in Coquitlam" loading="lazy">
+          <img src="/images/gates/poco-tech-gate-board.webp" alt="POCO Garage Doors technician programming a LiftMaster universal receiver on a residential gate operator in Coquitlam" loading="lazy">
         </div>
       </div>
 
@@ -284,7 +294,7 @@
       <div class="poco-gallery">
 
         <article class="poco-job">
-          <div class="poco-job-img"><img src="/images/gates/sliding-gate-remote.jpg" alt="Hand holding LiftMaster remote control opening a residential sliding driveway gate in Port Coquitlam after POCO Garage Doors programmed the receiver" loading="lazy"></div>
+          <div class="poco-job-img"><img src="/images/gates/sliding-gate-remote.webp" alt="Hand holding LiftMaster remote control opening a residential sliding driveway gate in Port Coquitlam after POCO Garage Doors programmed the receiver" loading="lazy"></div>
           <div class="poco-job-body">
             <span class="poco-job-tag">Receiver Install &amp; Pairing</span>
             <h3>One Remote For Garage And Gate</h3>
@@ -293,7 +303,7 @@
         </article>
 
         <article class="poco-job">
-          <div class="poco-job-img"><img src="/images/gates/sliding-gate-motor.jpg" alt="Newly serviced sliding gate motor with control board and limit switches installed by POCO Garage Doors on a Coquitlam residential property" loading="lazy"></div>
+          <div class="poco-job-img"><img src="/images/gates/sliding-gate-motor.webp" alt="Newly serviced sliding gate motor with control board and limit switches installed by POCO Garage Doors on a Coquitlam residential property" loading="lazy"></div>
           <div class="poco-job-body">
             <span class="poco-job-tag">Sliding Gate Motor</span>
             <h3>Sliding Gate Motor Replacement</h3>
@@ -302,7 +312,7 @@
         </article>
 
         <article class="poco-job">
-          <div class="poco-job-img"><img src="/images/gates/sliding-gate-coquitlam.jpg" alt="POCO Garage Doors technician wiring a LiftMaster universal gate receiver into a sliding gate operator control board in Coquitlam" loading="lazy"></div>
+          <div class="poco-job-img"><img src="/images/gates/sliding-gate-coquitlam.webp" alt="POCO Garage Doors technician wiring a LiftMaster universal gate receiver into a sliding gate operator control board in Coquitlam" loading="lazy"></div>
           <div class="poco-job-body">
             <span class="poco-job-tag">Control Board Wiring</span>
             <h3>Universal Receiver Wired To Open Input</h3>
@@ -311,7 +321,7 @@
         </article>
 
         <article class="poco-job">
-          <div class="poco-job-img"><img src="/images/gates/poco-tech-gate-board.jpg" alt="POCO Garage Doors technician programming gate automation control board with laptop and digital multimeter on a Tri-Cities driveway" loading="lazy"></div>
+          <div class="poco-job-img"><img src="/images/gates/poco-tech-gate-board.webp" alt="POCO Garage Doors technician programming gate automation control board with laptop and digital multimeter on a Tri-Cities driveway" loading="lazy"></div>
           <div class="poco-job-body">
             <span class="poco-job-tag">Diagnostic &amp; Programming</span>
             <h3>Gate Diagnostics &amp; Remote Programming</h3>
@@ -402,7 +412,7 @@
     <div class="poco-footer-cols">
 
       <div class="poco-footer-brand">
-        <img class="poco-footer-logo" src="/images/logo.png" alt="POCO Garage Doors" loading="lazy" decoding="async">
+        <img class="poco-footer-logo" src="/images/logo.webp" alt="POCO Garage Doors" loading="lazy" decoding="async">
         <p>Tri-Cities' local garage door specialists. Serving Coquitlam, Port Coquitlam &amp; Port Moody &#8212; residential, strata and commercial.</p>
       </div>
 
@@ -447,6 +457,6 @@
     </div>
   </div>
 </footer>
-<script src="/scripts.js"></script>
+<script src="/scripts.js?v=3"></script>
 </body>
 </html>

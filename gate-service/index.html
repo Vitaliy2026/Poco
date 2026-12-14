@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18184587953"></script>
+<!-- Google tag (gtag.js), loaded after first interaction or shortly after page load so it doesn't slow the page -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'AW-18184587953');
+  (function () {
+    var loaded = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function load() {
+      if (loaded) return; loaded = true;
+      evs.forEach(function (e) { removeEventListener(e, load); });
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18184587953';
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { addEventListener(e, load, { passive: true, once: true }); });
+    addEventListener('load', function () { setTimeout(load, 3500); });
+  })();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -113,12 +123,12 @@
 
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/images/gates/gateservice-hero-sm.webp" media="(max-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="/images/gates/gateservice-hero.webp" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 
 </head>
 <body>
@@ -137,7 +147,7 @@
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="/images/logo.png" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
+      <img src="/images/logo.webp" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
     </a>
     <ul class="nav-menu" id="navMenu">
       <li><a href="/" id="nav-home">Home</a></li>
@@ -210,23 +220,23 @@
       <div class="brand-marquee" aria-label="Gate brands serviced by POCO Garage Doors">
         <div class="brand-marquee-track">
           <!-- Set 1 -->
-          <a href="https://www.liftmaster.com/" target="_blank" rel="noopener" aria-label="LiftMaster"><img src="/images/gates/brands/liftmaster.png" alt="LiftMaster gate operators serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
-          <a href="https://www.deasystem.com/en" target="_blank" rel="noopener" aria-label="DEA System"><img src="/images/gates/brands/dea.png" alt="DEA System gate motors serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
-          <a href="https://www.faac.ca/" target="_blank" rel="noopener" aria-label="FAAC"><img src="/images/gates/brands/faac.png" alt="FAAC gate automation serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
-          <a href="https://www.came.com/" target="_blank" rel="noopener" aria-label="CAME"><img src="/images/gates/brands/came.png" alt="CAME gate automation serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
-          <a href="https://niceforyou.com/" target="_blank" rel="noopener" aria-label="Nice"><img src="/images/gates/brands/nice.png" alt="Nice gate operators serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
+          <a href="https://www.liftmaster.com/" target="_blank" rel="noopener" aria-label="LiftMaster"><img src="/images/gates/brands/liftmaster.webp" alt="LiftMaster gate operators serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
+          <a href="https://www.deasystem.com/en" target="_blank" rel="noopener" aria-label="DEA System"><img src="/images/gates/brands/dea.webp" alt="DEA System gate motors serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
+          <a href="https://www.faac.ca/" target="_blank" rel="noopener" aria-label="FAAC"><img src="/images/gates/brands/faac.webp" alt="FAAC gate automation serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
+          <a href="https://www.came.com/" target="_blank" rel="noopener" aria-label="CAME"><img src="/images/gates/brands/came.webp" alt="CAME gate automation serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
+          <a href="https://niceforyou.com/" target="_blank" rel="noopener" aria-label="Nice"><img src="/images/gates/brands/nice.webp" alt="Nice gate operators serviced by POCO Garage Doors" loading="lazy" decoding="async"></a>
           <!-- Set 2 (duplicate for seamless loop) -->
-          <a href="https://www.liftmaster.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/liftmaster.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
-          <a href="https://www.deasystem.com/en" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/dea.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
-          <a href="https://www.faac.ca/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/faac.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
-          <a href="https://www.came.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/came.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
-          <a href="https://niceforyou.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/nice.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+          <a href="https://www.liftmaster.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/liftmaster.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+          <a href="https://www.deasystem.com/en" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/dea.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+          <a href="https://www.faac.ca/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/faac.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+          <a href="https://www.came.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/came.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
+          <a href="https://niceforyou.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/gates/brands/nice.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></a>
         </div>
       </div>
 
       <!-- ── Service: Gate Opener Repair ── -->
       <article class="poco-job" style="margin-top:48px">
-        <div class="poco-job-img"><img src="/images/gates/gate-service-1.jpg" alt="LiftMaster sliding gate operator installed and serviced by POCO Garage Doors on a residential driveway gate" loading="lazy"></div>
+        <div class="poco-job-img"><img src="/images/gates/gate-service-1.webp" alt="LiftMaster sliding gate operator installed and serviced by POCO Garage Doors on a residential driveway gate" loading="lazy"></div>
         <div class="poco-job-body">
           <span class="poco-job-tag">Gate Opener Repair</span>
           <h3>Gate Opener Repair</h3>
@@ -238,7 +248,7 @@
 
       <!-- ── Service: Gate Automation & Opener Installation ── -->
       <article class="poco-job reverse">
-        <div class="poco-job-img"><img src="/images/gates/gate-service-2.jpg" alt="Residential sliding driveway gate automated with a POCO Garage Doors gate opener installation in the Tri-Cities" loading="lazy"></div>
+        <div class="poco-job-img"><img src="/images/gates/gate-service-2.webp" alt="Residential sliding driveway gate automated with a POCO Garage Doors gate opener installation in the Tri-Cities" loading="lazy"></div>
         <div class="poco-job-body">
           <span class="poco-job-tag">Automation &amp; Installations</span>
           <h3>Gate Automation &amp; Opener Installation</h3>
@@ -366,7 +376,7 @@
     <div class="poco-footer-cols">
 
       <div class="poco-footer-brand">
-        <img class="poco-footer-logo" src="/images/logo.png" alt="POCO Garage Doors" loading="lazy" decoding="async">
+        <img class="poco-footer-logo" src="/images/logo.webp" alt="POCO Garage Doors" loading="lazy" decoding="async">
         <p>Tri-Cities' local garage door specialists. Serving Coquitlam, Port Coquitlam &amp; Port Moody &#8212; residential, strata and commercial.</p>
       </div>
 
@@ -411,6 +421,6 @@
     </div>
   </div>
 </footer>
-<script src="/scripts.js"></script>
+<script src="/scripts.js?v=3"></script>
 </body>
 </html>

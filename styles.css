@@ -1,3 +1,14 @@
+/* Self-hosted fonts (latin subset) */
+@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/bebas-neue-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/barlow-latin-500-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/barlow-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/barlow-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/barlow-latin-900-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-condensed-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/barlow-condensed-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/barlow-condensed-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
 
 :root {
   --red: #C0181A;
@@ -124,7 +135,7 @@ nav {
   background-image:
     linear-gradient(90deg, rgba(15,15,15,.74) 0%, rgba(15,15,15,.45) 45%, rgba(15,15,15,.15) 100%),
     linear-gradient(135deg, rgba(192,24,26,.12) 0%, transparent 60%),
-    url('images/hero-garage.jpg');
+    url('/images/hero-garage.webp');
   background-size: cover, cover, cover;
   background-position: center, center, center right;
   background-repeat: no-repeat;
@@ -490,32 +501,32 @@ section { padding: 80px 24px; }
   background: linear-gradient(110deg, rgba(20,20,20,.78) 0%, rgba(20,20,20,.45) 50%, rgba(20,20,20,.10) 100%);
   z-index: 1;
 }
-.inner-hero--gate { background-image: url('images/gates/gate-hero.jpg'); }
-.inner-hero--gateservice { background-image: url('images/gates/gateservice-hero.jpg'); background-position: center 60%; }
-.inner-hero--warehouse { background-image: url('images/warehouse/warehouse-hero.jpg'); background-position: center 65%; }
-.inner-hero--overhead { background-image: url('images/overhead/overhead-hero.jpg'); background-position: center 60%; }
-.inner-hero--maintenance { background-image: url('images/maintenance/hero-parkade-gate.jpg'); background-position: center 55%; }
-.inner-hero--strata { background-image: url('images/strata/hero-clearance.jpg'); background-position: center 50%; }
+.inner-hero--gate { background-image: url('/images/gates/gate-hero.webp'); }
+.inner-hero--gateservice { background-image: url('/images/gates/gateservice-hero.webp'); background-position: center 60%; }
+.inner-hero--warehouse { background-image: url('/images/warehouse/warehouse-hero.webp'); background-position: center 65%; }
+.inner-hero--overhead { background-image: url('/images/overhead/overhead-hero.webp'); background-position: center 60%; }
+.inner-hero--maintenance { background-image: url('/images/maintenance/hero-parkade-gate.webp'); background-position: center 55%; }
+.inner-hero--strata { background-image: url('/images/strata/hero-clearance.webp'); background-position: center 50%; }
 .inner-hero--strata::before { background: linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.6) 50%, rgba(0,0,0,.3) 100%); }
 @media (max-width: 768px) { .inner-hero--strata::before { background: linear-gradient(180deg, rgba(0,0,0,.65) 0%, rgba(0,0,0,.6) 100%); } }
 .inner-hero--maintenance::before { background: linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.6) 45%, rgba(0,0,0,.25) 100%); }
 @media (max-width: 768px) { .inner-hero--maintenance::before { background: linear-gradient(180deg, rgba(0,0,0,.65) 0%, rgba(0,0,0,.55) 100%); } }
-.inner-hero--commopeners { background-image: url('images/openers/commopeners-hero.jpg'); background-position: center 55%; }
+.inner-hero--commopeners { background-image: url('/images/openers/commopeners-hero.webp'); background-position: center 55%; }
 .inner-hero--commopeners::before { background: linear-gradient(90deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.3) 100%); }
 @media (max-width: 768px) { .inner-hero--commopeners::before { background: linear-gradient(180deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.6) 100%); } }
-.inner-hero--openers { background-image: url('/images/openers/openers-hero.jpg?v=2'); background-position: center 55%; }
+.inner-hero--openers { background-image: url('/images/openers/openers-hero.webp'); background-position: center 55%; }
 .inner-hero--openers::before { background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.25) 100%); }
 @media (max-width: 768px) { .inner-hero--openers::before { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.6) 100%); } }
-.inner-hero--portcoquitlam { background-image: url('images/portcoquitlam/hero-portcoquitlam.jpg'); background-position: center 60%; }
+.inner-hero--portcoquitlam { background-image: url('/images/portcoquitlam/hero-portcoquitlam.webp'); background-position: center 60%; }
 .inner-hero--portcoquitlam::before { background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.25) 100%); }
 @media (max-width: 768px) { .inner-hero--portcoquitlam::before { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.6) 100%); } }
-.inner-hero--portmoody { background-image: url('images/portmoody/hero-portmoody.jpg'); background-position: center 55%; }
+.inner-hero--portmoody { background-image: url('/images/portmoody/hero-portmoody.webp'); background-position: center 55%; }
 .inner-hero--portmoody::before { background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.25) 100%); }
 @media (max-width: 768px) { .inner-hero--portmoody::before { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.6) 100%); } }
-.inner-hero--coquitlam { background-image: url('/images/garage-door-repair-coquitlam/hero-coquitlam.jpg'); background-position: center 55%; }
+.inner-hero--coquitlam { background-image: url('/images/garage-door-repair-coquitlam/hero-coquitlam.webp'); background-position: center 55%; }
 .inner-hero--coquitlam::before { background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.25) 100%); }
 @media (max-width: 768px) { .inner-hero--coquitlam::before { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.6) 100%); } }
-.inner-hero--notclosing { background-image: url('images/notclosing/door-stuck-open.jpg'); background-position: center 50%; }
+.inner-hero--notclosing { background-image: url('/images/notclosing/door-stuck-open.webp'); background-position: center 50%; }
 .inner-hero--notclosing::before { background: linear-gradient(90deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.55) 50%, rgba(0,0,0,.3) 100%); }
 @media (max-width: 768px) { .inner-hero--notclosing::before { background: linear-gradient(180deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.6) 100%); } }
 .inner-hero--overhead::before { background: linear-gradient(90deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,.25) 100%); }
@@ -875,7 +886,7 @@ section { padding: 80px 24px; }
 .springs-hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--red); z-index: 4; }
 .springs-hero-bg {
   position: absolute; inset: 0;
-  background-image: url('images/springs/hero-springs.jpg');
+  background-image: url('/images/springs/hero-springs.webp');
   background-size: cover; background-position: center;
   opacity: .55;
 }
@@ -1047,7 +1058,7 @@ svg:not([width]):not([height]) { width: 1em; height: 1em; }
 }
 .cta-banner::before {
   content: ''; position: absolute; inset: 0;
-  background-image: url('images/springs/hero-springs.jpg');
+  background-image: url('/images/springs/hero-springs.webp');
   background-size: cover; background-position: center;
   opacity: .25;
 }
@@ -1500,7 +1511,7 @@ p.lead { font-size: 1.08rem; line-height: 1.7; color: #2a2a2a; margin-bottom: 16
   .hero-bg {
     background-image:
       linear-gradient(180deg, rgba(15,15,15,.72) 0%, rgba(15,15,15,.58) 60%, rgba(15,15,15,.80) 100%),
-      url('images/hero-garage.jpg');
+      url('/images/hero-garage-sm.webp');
     background-size: cover, cover;
     background-position: center, center;
   }
@@ -1860,3 +1871,24 @@ form.home-contact-form + .poco-form-status { color: rgba(255,255,255,.9); }
   .thanks-upsell-actions .btn-primary, .thanks-upsell-actions .btn-outline { width: 100%; justify-content: center; }
 }
 
+
+/* Smaller hero images on phones */
+@media (max-width: 768px) {
+  .inner-hero--gate { background-image: url('/images/gates/gate-hero-sm.webp'); }
+  .inner-hero--gateservice { background-image: url('/images/gates/gateservice-hero-sm.webp'); }
+  .inner-hero--warehouse { background-image: url('/images/warehouse/warehouse-hero-sm.webp'); }
+  .inner-hero--overhead { background-image: url('/images/overhead/overhead-hero-sm.webp'); }
+  .inner-hero--maintenance { background-image: url('/images/maintenance/hero-parkade-gate-sm.webp'); }
+  .inner-hero--strata { background-image: url('/images/strata/hero-clearance-sm.webp'); }
+  .inner-hero--commopeners { background-image: url('/images/openers/commopeners-hero-sm.webp'); }
+  .inner-hero--openers { background-image: url('/images/openers/openers-hero-sm.webp'); }
+  .inner-hero--portcoquitlam { background-image: url('/images/portcoquitlam/hero-portcoquitlam-sm.webp'); }
+  .inner-hero--portmoody { background-image: url('/images/portmoody/hero-portmoody-sm.webp'); }
+  .inner-hero--coquitlam { background-image: url('/images/garage-door-repair-coquitlam/hero-coquitlam-sm.webp'); }
+  .inner-hero--notclosing { background-image: url('/images/notclosing/door-stuck-open-sm.webp'); }
+  .springs-hero-bg { background-image: url('/images/springs/hero-springs-sm.webp'); }
+  .cta-banner::before { background-image: url('/images/springs/hero-springs-sm.webp'); }
+}
+.springs-hero-bg--custom { background-image: var(--hero); }
+@media (max-width: 768px) { .springs-hero-bg--custom { background-image: var(--hero-sm); } }
+@media (max-width: 768px) { .section-bg-image { background-image: var(--bg-sm, var(--bg)); } }

@@ -91,16 +91,17 @@ window.addEventListener('resize', () => { if (window.innerWidth > 900) closeMobi
 // Fires on every phone (tel:) and SMS (sms:) click across all pages.
 // Conversion: AW-18184587953/Z9YbCKTClbUcELGVi99D (Click to call)
 function gadsConversion(url) {
-  if (typeof gtag !== 'function') {
-    if (url) window.location = url;
-    return false;
-  }
+  let done = false;
+  const go = function () { if (done) return; done = true; if (url) window.location = url; };
+  if (typeof gtag !== 'function') { go(); return false; }
   gtag('event', 'conversion', {
     send_to: 'AW-18184587953/Z9YbCKTClbUcELGVi99D',
     value: 1.0,
     currency: 'CAD',
-    event_callback: function () { if (url) window.location = url; }
+    event_callback: go
   });
+  // Never leave the visitor waiting: if gtag.js is still loading or blocked, dial anyway.
+  setTimeout(go, 1000);
   return false;
 }
 

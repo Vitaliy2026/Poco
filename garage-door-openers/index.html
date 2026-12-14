@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18184587953"></script>
+<!-- Google tag (gtag.js), loaded after first interaction or shortly after page load so it doesn't slow the page -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'AW-18184587953');
+  (function () {
+    var loaded = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function load() {
+      if (loaded) return; loaded = true;
+      evs.forEach(function (e) { removeEventListener(e, load); });
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18184587953';
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { addEventListener(e, load, { passive: true, once: true }); });
+    addEventListener('load', function () { setTimeout(load, 3500); });
+  })();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -113,12 +123,12 @@
 
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/images/openers/openers-hero-sm.webp" media="(max-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="/images/openers/openers-hero.webp" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 
 </head>
 <body>
@@ -137,7 +147,7 @@
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="/images/logo.png" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
+      <img src="/images/logo.webp" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
     </a>
     <ul class="nav-menu" id="navMenu">
       <li><a href="/" id="nav-home">Home</a></li>
@@ -212,7 +222,7 @@
           <div class="tier-tag">Basic &#8226; Simple. Smart. Dependable.</div>
           <div class="tier-name">Essential Drive</div>
           <div class="tier-model">LiftMaster 2220L &#8226; DC Chain Drive</div>
-          <div class="tier-img"><img src="/images/openers/2220L.png" alt="LiftMaster 2220L Basic Chain Drive Garage Door Opener" loading="lazy"></div>
+          <div class="tier-img"><img src="/images/openers/2220L.webp" alt="LiftMaster 2220L Basic Chain Drive Garage Door Opener" loading="lazy"></div>
           <div class="tier-tagline">Reliable Wi-Fi chain drive for everyday garages.</div>
           <p class="tier-desc">The LiftMaster 2220L is a budget-friendly DC chain drive garage door opener with built-in Wi-Fi and MyQ smart control. Smooth, soft-start/soft-stop motion, integrated camera, and a multi-function L955W control panel make it the smart pick for standard residential doors in Tri-Cities homes.</p>
           <ul class="tier-features">
@@ -237,7 +247,7 @@
           <div class="tier-tag">Premium &#8226; Plus &#8226; Smart Control</div>
           <div class="tier-name">Smart Belt Drive</div>
           <div class="tier-model">LiftMaster 6580L &#8226; DC LED Belt Drive</div>
-          <div class="tier-img"><img src="/images/openers/6580L.png" alt="LiftMaster 6580L Premium Belt Drive Garage Door Opener with battery backup" loading="lazy"></div>
+          <div class="tier-img"><img src="/images/openers/6580L.webp" alt="LiftMaster 6580L Premium Belt Drive Garage Door Opener with battery backup" loading="lazy"></div>
           <div class="tier-tagline">Whisper-quiet belt drive with battery backup.</div>
           <p class="tier-desc">The LiftMaster 6580L is our most popular premium garage door opener &#8212; a 1 HP DC belt drive with battery backup, integrated camera, dual LED lighting, and full MyQ smart-home integration. Vibration-free belt drive operation makes it the ideal choice for attached garages and rooms above the garage.</p>
           <ul class="tier-features">
@@ -262,7 +272,7 @@
           <div class="tier-tag">Wall-Mount &#8226; Quietest. Most Powerful.</div>
           <div class="tier-name">Pro Wall-Mount</div>
           <div class="tier-model">LiftMaster 98022 &#8226; DC Jackshaft</div>
-          <div class="tier-img"><img src="/images/openers/98022.png" alt="LiftMaster 98022 Wall Mount Jackshaft Garage Door Opener" loading="lazy"></div>
+          <div class="tier-img"><img src="/images/openers/98022.webp" alt="LiftMaster 98022 Wall Mount Jackshaft Garage Door Opener" loading="lazy"></div>
           <div class="tier-tagline">Ceiling-free wall-mount for tall &amp; custom garages.</div>
           <p class="tier-desc">The LiftMaster 98022 is a wall-mount jackshaft garage door opener that installs beside the door &#8212; freeing the entire ceiling for storage, car lifts, vaulted ceilings, or low-headroom situations. Lifts doors up to 850 lbs with battery backup, automatic deadbolt lock, and integrated camera. The quietest, most powerful opener LiftMaster makes for residential applications.</p>
           <ul class="tier-features">
@@ -366,7 +376,7 @@
     <div class="poco-footer-cols">
 
       <div class="poco-footer-brand">
-        <img class="poco-footer-logo" src="/images/logo.png" alt="POCO Garage Doors" loading="lazy" decoding="async">
+        <img class="poco-footer-logo" src="/images/logo.webp" alt="POCO Garage Doors" loading="lazy" decoding="async">
         <p>Tri-Cities' local garage door specialists. Serving Coquitlam, Port Coquitlam &amp; Port Moody &#8212; residential, strata and commercial.</p>
       </div>
 
@@ -411,6 +421,6 @@
     </div>
   </div>
 </footer>
-<script src="/scripts.js"></script>
+<script src="/scripts.js?v=3"></script>
 </body>
 </html>

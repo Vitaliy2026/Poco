@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18184587953"></script>
+<!-- Google tag (gtag.js), loaded after first interaction or shortly after page load so it doesn't slow the page -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'AW-18184587953');
+  (function () {
+    var loaded = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function load() {
+      if (loaded) return; loaded = true;
+      evs.forEach(function (e) { removeEventListener(e, load); });
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18184587953';
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { addEventListener(e, load, { passive: true, once: true }); });
+    addEventListener('load', function () { setTimeout(load, 3500); });
+  })();
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -113,12 +123,12 @@
 
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="preload" as="image" href="/images/portmoody/hero-portmoody-sm.webp" media="(max-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="/images/portmoody/hero-portmoody.webp" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-condensed-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=3">
 
 </head>
 <body>
@@ -137,7 +147,7 @@
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="/images/logo.png" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
+      <img src="/images/logo.webp" alt="POCO Garage Doors Logo" width="160" height="80" decoding="async">
     </a>
     <ul class="nav-menu" id="navMenu">
       <li><a href="/" id="nav-home">Home</a></li>
@@ -260,7 +270,7 @@
       <div class="poco-gallery">
 
         <div class="poco-job">
-          <img src="/images/portmoody/spring-replacement.jpg" alt="Pair of new black oil-tempered torsion springs and centre bearing plate laid out on a Port Moody driveway, ready for installation" loading="lazy">
+          <img src="/images/portmoody/spring-replacement.webp" alt="Pair of new black oil-tempered torsion springs and centre bearing plate laid out on a Port Moody driveway, ready for installation" loading="lazy">
           <div class="poco-job-body">
             <h3>Broken Garage Door Spring Replacement in Port Moody</h3>
             <p>A snapped torsion spring is the #1 reason a garage door suddenly stops opening. If you heard a loud bang in your Port Moody garage and the door now feels extremely heavy or won't lift, you almost certainly have a broken spring. Don't try to force it open with the opener &#8212; you'll burn out the motor or strip the gears. Call us for same-day spring replacement anywhere in PoMo.</p>
@@ -270,7 +280,7 @@
         </div>
 
         <div class="poco-job reverse">
-          <img src="/images/portmoody/cable-snapped.jpg" alt="Snapped garage door cable hanging in loose loops off the cable drum at the top corner of a Port Moody garage" loading="lazy">
+          <img src="/images/portmoody/cable-snapped.webp" alt="Snapped garage door cable hanging in loose loops off the cable drum at the top corner of a Port Moody garage" loading="lazy">
           <div class="poco-job-body">
             <h3>Garage Door Cable Replacement in Port Moody</h3>
             <p>Garage door lifting cables are a critical safety part that wear out from rust, fraying, and sudden drops after a spring failure. If a cable has come off the drum, you can see rust or broken strands, or the door is hanging crooked, the cables need to be replaced immediately. A snapped cable can cause the door to drop violently and damage panels or vehicles.</p>
@@ -280,7 +290,7 @@
         </div>
 
         <div class="poco-job">
-          <img src="/images/portmoody/off-track.jpg" alt="White sectional garage door knocked off track on a Port Moody home with stone facade, panels hanging at an angle in the opening" loading="lazy">
+          <img src="/images/portmoody/off-track.webp" alt="White sectional garage door knocked off track on a Port Moody home with stone facade, panels hanging at an angle in the opening" loading="lazy">
           <div class="poco-job-body">
             <h3>Off-Track Garage Door Repair in Port Moody</h3>
             <p>A garage door that has come off its track is an emergency. The door is unstable, panels can bend, and the opener can be seriously damaged if you keep cycling it. The most common causes in Port Moody are vehicle impact (catching the door on a bumper backing out), a snapped cable, broken rollers, or a loose track bracket. Whatever the cause, stop operating the door and call us right away.</p>
@@ -290,7 +300,7 @@
         </div>
 
         <div class="poco-job reverse">
-          <img src="/images/portmoody/new-door-install.jpg" alt="Brand new white insulated sectional garage door freshly installed inside a Port Moody garage, viewed from inside looking out" loading="lazy">
+          <img src="/images/portmoody/new-door-install.webp" alt="Brand new white insulated sectional garage door freshly installed inside a Port Moody garage, viewed from inside looking out" loading="lazy">
           <div class="poco-job-body">
             <h3>New Insulated Garage Door Installation in Port Moody</h3>
             <p>Replacing an old, drafty, or damaged garage door is one of the highest-ROI upgrades you can make to a Port Moody home. We install insulated sectional doors in steel, aluminum full-view, and wood-grain finishes &#8212; with R-values up to R-18 for warmer garages and quieter operation. Free in-home consultations, written quotes, and a wide selection of styles to match your home's curb appeal.</p>
@@ -300,7 +310,7 @@
         </div>
 
         <div class="poco-job">
-          <img src="/images/portmoody/motor-repair.jpg" alt="Stripped white nylon drive gear caked in grease and shavings inside an opened LiftMaster opener housing at a Port Moody home" loading="lazy">
+          <img src="/images/portmoody/motor-repair.webp" alt="Stripped white nylon drive gear caked in grease and shavings inside an opened LiftMaster opener housing at a Port Moody home" loading="lazy">
           <div class="poco-job-body">
             <h3>Garage Door Opener Motor Repair in Port Moody</h3>
             <p>If your garage door opener motor hums but the door doesn't move, makes a loud grinding noise, or runs only partway and stops, the internal drive gear is almost certainly stripped. We repair every brand of opener motor in Port Moody &#8212; LiftMaster, Chamberlain, Craftsman, Genie, Sears, and Sommer &#8212; with full gear-and-sprocket kits stocked on the truck for same-day service.</p>
@@ -310,7 +320,7 @@
         </div>
 
         <div class="poco-job reverse">
-          <img src="/images/portmoody/hinge-bracket.jpg" alt="New galvanized garage door hinge and bracket installed between two white insulated panels on a Port Moody garage door" loading="lazy">
+          <img src="/images/portmoody/hinge-bracket.webp" alt="New galvanized garage door hinge and bracket installed between two white insulated panels on a Port Moody garage door" loading="lazy">
           <div class="poco-job-body">
             <h3>Garage Door Hinge &amp; Bracket Replacement</h3>
             <p>Cracked or broken hinges are a common cause of popping noises, panel separation, and doors that bind mid-travel. If your Port Moody garage door is making a loud snap when it transitions around the curve, scraping the track, or showing visible cracks at the panel joints, the hinges and roller brackets need to be replaced before the panels themselves get damaged.</p>
@@ -320,7 +330,7 @@
         </div>
 
         <div class="poco-job">
-          <img src="/images/portmoody/rollers.jpg" alt="Worn black plastic garage door roller next to its mounting bracket and torsion shaft, dust and debris visible from years of use, on a Port Moody door" loading="lazy">
+          <img src="/images/portmoody/rollers.webp" alt="Worn black plastic garage door roller next to its mounting bracket and torsion shaft, dust and debris visible from years of use, on a Port Moody door" loading="lazy">
           <div class="poco-job-body">
             <h3>Garage Door Roller Replacement &mdash; Quiet Door Upgrade</h3>
             <p>If your garage door is loud, grinding, or scraping every time it cycles, worn rollers are almost always the culprit. Old plastic and steel rollers wear out, lose their bearings, and start grinding against the track &#8212; loud doors that wake the kids, shake the house, and force the opener to fight friction. Replacing rollers is one of the highest-impact, lowest-cost upgrades on any Port Moody garage door.</p>
@@ -330,7 +340,7 @@
         </div>
 
         <div class="poco-job reverse">
-          <img src="/images/portmoody/preventive-maintenance.jpg" alt="Black torsion spring mounted on a clean shaft above a residential garage door in Port Moody after a preventive maintenance service visit, with Creative Door service tag visible" loading="lazy">
+          <img src="/images/portmoody/preventive-maintenance.webp" alt="Black torsion spring mounted on a clean shaft above a residential garage door in Port Moody after a preventive maintenance service visit, with Creative Door service tag visible" loading="lazy">
           <div class="poco-job-body">
             <h3>Garage Door Preventive Maintenance &amp; Tune-Up</h3>
             <p>An annual garage door tune-up is the cheapest insurance you can buy on the largest moving part of your home. Regular maintenance prevents broken springs, snapped cables, worn rollers, and unexpected breakdowns &#8212; and it's required to keep most manufacturer warranties valid. We offer affordable annual maintenance plans for Port Moody homeowners and property managers.</p>
@@ -340,7 +350,7 @@
         </div>
 
         <div class="poco-job">
-          <img src="/images/portmoody/gear-sprocket.jpg" alt="Old chewed-up LiftMaster drive gear and sprocket assembly next to a brand-new white nylon replacement gear kit on a Port Moody work bench" loading="lazy">
+          <img src="/images/portmoody/gear-sprocket.webp" alt="Old chewed-up LiftMaster drive gear and sprocket assembly next to a brand-new white nylon replacement gear kit on a Port Moody work bench" loading="lazy">
           <div class="poco-job-body">
             <h3>LiftMaster Gear &amp; Sprocket Kit Replacement</h3>
             <p>If your LiftMaster, Chamberlain, or Craftsman opener is humming without lifting the door, grinding loudly, or only moving the door a few inches before stopping, the drive gear and sprocket kit needs to be replaced. This is the single most common opener repair we do in Port Moody &#8212; and on most openers under 15 years old, a $30 gear kit gives you another 10+ years of service for a fraction of the cost of a new opener.</p>
@@ -394,7 +404,7 @@
     <div class="poco-footer-cols">
 
       <div class="poco-footer-brand">
-        <img class="poco-footer-logo" src="/images/logo.png" alt="POCO Garage Doors" loading="lazy" decoding="async">
+        <img class="poco-footer-logo" src="/images/logo.webp" alt="POCO Garage Doors" loading="lazy" decoding="async">
         <p>Tri-Cities' local garage door specialists. Serving Coquitlam, Port Coquitlam &amp; Port Moody &#8212; residential, strata and commercial.</p>
       </div>
 
@@ -439,6 +449,6 @@
     </div>
   </div>
 </footer>
-<script src="/scripts.js"></script>
+<script src="/scripts.js?v=3"></script>
 </body>
 </html>
